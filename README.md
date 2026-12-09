@@ -2,8 +2,8 @@
 
 **Version:** 1.1.0  
 **Game:** openIG2  
-**Author:** Tomi (confirm GitHub display name before publishing)  
-**License:** CC-BY-4.0 (proposed; confirm before publishing)
+**Author:** Tomi
+**License:** CC-BY-4.0
 
 ## Overview
 
