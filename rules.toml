@@ -1,0 +1,131 @@
+# Advanced Missile Weapons v1.1 — six standalone torpedo variants.
+# Vanilla torpedo techs 65/66/67 and vanilla weapon records 13/14/15 are unchanged.
+# New research technologies receive free IDs from category 5 at mod load.
+# Each variant explicitly inherits its vanilla tier role for pod compatibility.
+
+[[techs.new]]
+key = "ion_torpedo"
+category = 5
+like = 65
+name = "Ion Torpedo"
+description = ["Fast-moving torpedo with", "shorter reload and lower damage."]
+prerequisites = [65]
+price = 115
+firepower = 15
+research_cost = 5000
+research_time = 4000
+
+[[space_weapons.new]]
+key = "ion_torpedo"
+like = 13
+speed = 2.1
+range = 20000
+reload = 350
+accuracy = 100
+spread = 0.03
+
+[[techs.new]]
+key = "proton_torpedo"
+category = 5
+like = 65
+name = "Proton Torpedo"
+description = ["High-damage torpedo with", "a slower reload cycle."]
+prerequisites = [65]
+price = 140
+firepower = 40
+research_cost = 5000
+research_time = 4000
+
+[[space_weapons.new]]
+key = "proton_torpedo"
+like = 13
+speed = 0.7
+range = 20000
+reload = 500
+accuracy = 100
+spread = 0.03
+
+[[techs.new]]
+key = "advanced_ion_torpedo"
+category = 5
+like = 66
+name = "Advanced Ion Torpedo"
+description = ["Fast advanced torpedo with", "increased range and reload."]
+prerequisites = [66, "ion_torpedo"]
+price = 225
+firepower = 30
+research_cost = 10000
+research_time = 8000
+
+[[space_weapons.new]]
+key = "advanced_ion_torpedo"
+like = 14
+speed = 2.5
+range = 25000
+reload = 350
+accuracy = 100
+spread = 0.03
+
+[[techs.new]]
+key = "advanced_proton_torpedo"
+category = 5
+like = 66
+name = "Advanced Proton Torpedo"
+description = ["Powerful advanced torpedo", "with a slower reload cycle."]
+prerequisites = [66, "proton_torpedo"]
+price = 250
+firepower = 80
+research_cost = 10000
+research_time = 8000
+
+[[space_weapons.new]]
+key = "advanced_proton_torpedo"
+like = 14
+speed = 0.7
+range = 20000
+reload = 500
+accuracy = 100
+spread = 0.03
+
+[[techs.new]]
+key = "heavy_ion_torpedo"
+category = 5
+like = 67
+name = "Heavy Ion Torpedo"
+description = ["Heavy fast torpedo with", "extended engagement range."]
+prerequisites = [67, "advanced_ion_torpedo"]
+price = 350
+firepower = 50
+research_cost = 15000
+research_time = 12000
+
+[[space_weapons.new]]
+key = "heavy_ion_torpedo"
+like = 15
+speed = 3.0
+range = 30000
+reload = 350
+accuracy = 100
+spread = 0.03
+
+[[techs.new]]
+key = "heavy_proton_torpedo"
+category = 5
+like = 67
+name = "Heavy Proton Torpedo"
+description = ["Maximum-damage heavy torpedo", "with slower reload and long range."]
+prerequisites = [67, "advanced_proton_torpedo"]
+price = 400
+firepower = 120
+research_cost = 15000
+research_time = 12000
+
+[[space_weapons.new]]
+key = "heavy_proton_torpedo"
+like = 15
+speed = 1.0
+range = 30000
+reload = 500
+accuracy = 100
+spread = 0.03
+
